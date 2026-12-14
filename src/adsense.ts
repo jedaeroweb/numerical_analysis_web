@@ -1,0 +1,1 @@
+export const ADSENSE_CLIENT = 'ca-pub-5400903051441488'

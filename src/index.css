@@ -1,0 +1,107 @@
+:root {
+  color-scheme: light dark;
+
+  &[data-theme='light'] {
+    color-scheme: light;
+  }
+  &[data-theme='dark'] {
+    color-scheme: dark;
+  }
+
+  --page: light-dark(#e7e5e4, #27272a);
+  --surface: light-dark(#ffffff, #18181b);
+  --ink: light-dark(#292524, #f4f4f5);
+  --ink-2: light-dark(#57534e, #a1a1aa);
+  --line: light-dark(#d6d3d1, #3f3f46);
+  --axis: light-dark(#a8a29e, #71717a);
+  --control-border: light-dark(#8c8681, #7c7c86);
+  --wash: light-dark(#f5f5f4, #303035);
+  --accent: light-dark(#2370cd, #6aabf1);
+  --accent-wash: light-dark(#e6f0fc, #1b2c40);
+  --error: light-dark(#b92a2b, #f08a8b);
+  --curve: light-dark(#257de0, #338ced);
+  --root: light-dark(#f47230, #e76624);
+  --trace: light-dark(#00b894, #00a888);
+
+  /* 헤더·푸터 (parcel_sorter_web과 같은 색) */
+  --brand: light-dark(#d97706, #facc15);
+  --footer-link-hover: light-dark(#b45309, #38bdf8);
+  --nav-active: light-dark(#b45309, #facc15);
+  --on-accent: light-dark(#ffffff, #0b0b0b);
+  --formula: light-dark(#f1f0ee, #323237);
+  --footer: light-dark(#ffffff, #18181b);
+  --footer-control: light-dark(#f5f5f4, #27272a);
+  --footer-control-hover: light-dark(#e7e5e4, #3f3f46);
+  --footer-border: light-dark(#d6d3d1, #3f3f46);
+
+  --sans: system-ui, -apple-system, 'Segoe UI', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;
+  --math: 'STIX Two Text', 'Cambria Math', Cambria, 'Times New Roman', 'Noto Serif', serif;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--ink);
+  background: var(--page);
+  -webkit-text-size-adjust: 100%;
+}
+
+:lang(ja) {
+  --sans: system-ui, -apple-system, 'Hiragino Sans', 'Yu Gothic UI', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif;
+}
+
+:lang(zh) {
+  --sans: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif;
+}
+
+/* 애드센스가 광고를 감싼 #root의 min-height를 0으로 덮어쓰므로, 화면 높이는 body에서 잡는다. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+#root {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+:lang(ko) body {
+  word-break: keep-all;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
