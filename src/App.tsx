@@ -6,6 +6,7 @@ import { Faq } from './components/Faq.tsx'
 import { Footer } from './components/Footer.tsx'
 import { Header } from './components/Header.tsx'
 import { Methods } from './components/Methods.tsx'
+import { Privacy } from './components/Privacy.tsx'
 import { Solver } from './components/Solver.tsx'
 import { useI18n } from './i18n/index.ts'
 
@@ -29,6 +30,7 @@ function App() {
         {page === 'home' && <About />}
         {page === 'methods' && <Methods />}
         {page === 'faq' && <Faq />}
+        {page === 'privacy' && <Privacy />}
       </main>
       <Footer />
     </>

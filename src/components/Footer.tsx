@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
+import { ARTICLES } from '../i18n/articles/index.ts'
 import { LOCALES, useI18n } from '../i18n/index.ts'
 import { useTheme } from '../useTheme.ts'
 import { CheckIcon, LanguagesIcon, MoonIcon, SunIcon } from './icons.tsx'
 import { RouteLink } from './RouteLink.tsx'
 
 export function Footer() {
+  const { locale, page } = useI18n()
   return (
     <footer className="site-footer">
       <div className="site-inner">
@@ -16,6 +18,10 @@ export function Footer() {
           <a href="https://www.jedaeroweb.co.kr" target="_blank" rel="noopener noreferrer">
             Jedaeroweb
           </a>
+          <span className="divider">|</span>
+          <RouteLink to={{ locale, page: 'privacy' }} aria-current={page === 'privacy' ? 'page' : undefined}>
+            {ARTICLES[locale].privacy.title}
+          </RouteLink>
           <span className="divider">|</span>
           Copyleft © 2020 Jedaeroweb. All wrongs reserved.
         </address>

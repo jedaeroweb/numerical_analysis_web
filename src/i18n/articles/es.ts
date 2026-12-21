@@ -130,4 +130,83 @@ export const es: Article = {
       },
     ],
   },
+  privacy: {
+    title: 'Política de privacidad',
+    metaTitle: 'Política de privacidad – Calculadora de análisis numérico',
+    metaDescription:
+      'Qué información tratan la aplicación y el sitio web Calculadora de análisis numérico, cuál se usa para la publicidad y qué opciones tienes.',
+    effective: 'Fecha de entrada en vigor: 21 de diciembre de 2026',
+    sections: [
+      {
+        title: 'Resumen',
+        paragraphs: [
+          'Esta política se aplica a la aplicación Calculadora de análisis numérico (iOS y Android) y al sitio web que ofrece Jedaeroweb.',
+        ],
+        list: [
+          'No hay cuentas y no pedimos tu nombre, correo electrónico ni número de teléfono.',
+          'Las ecuaciones que introduces y tus ajustes se guardan solo en tu dispositivo.',
+          'Usamos los servicios publicitarios de Google para mostrar anuncios y, al hacerlo, Google trata cierta información.',
+        ],
+      },
+      {
+        title: 'Información guardada en tu dispositivo',
+        paragraphs: [
+          'La lista de ecuaciones y el idioma y el tema elegidos se guardan en tu dispositivo, en el almacenamiento de la aplicación o del navegador, para que estén disponibles la próxima vez. Esta información no se nos envía.',
+          'Puedes borrar ecuaciones de la lista. Si eliminas la aplicación o borras los datos del sitio en el navegador, se elimina todo lo guardado.',
+        ],
+      },
+      {
+        title: 'Publicidad e información que trata Google',
+        paragraphs: [
+          'La aplicación muestra anuncios con Google AdMob y el sitio web con Google AdSense. Google y sus socios publicitarios pueden recoger y tratar la siguiente información para mostrar y personalizar anuncios, medir su rendimiento y evitar clics fraudulentos.',
+          'Esta información puede tratarse en servidores situados fuera de tu país, y el plazo de conservación depende de las políticas de Google. Nosotros no la usamos para identificarte.',
+        ],
+        list: [
+          'Dirección IP y ubicación aproximada estimada a partir de ella',
+          'Identificadores publicitarios (si están disponibles), cookies y tecnologías similares',
+          'Información del dispositivo, el sistema operativo y el navegador',
+          'Datos de uso, como visualizaciones y clics en anuncios, y datos de errores y rendimiento',
+        ],
+        link: { to: 'google', label: 'Cómo utiliza Google la información de los sitios web o las aplicaciones que usan sus servicios' },
+      },
+      {
+        title: 'Tus opciones de publicidad',
+        paragraphs: [
+          'Si no quieres anuncios personalizados, puedes limitarlos de estas formas. La calculadora seguirá funcionando y es posible que veas anuncios no personalizados.',
+        ],
+        list: [
+          'iOS: Ajustes > Privacidad y seguridad > Seguimiento',
+          'Android: elimina el ID de publicidad en la sección Anuncios de los ajustes (la ubicación varía según el dispositivo)',
+          'Web: bloquea o elimina las cookies en los ajustes del navegador',
+        ],
+        link: { to: 'ads', label: 'Mi centro de anuncios de Google' },
+      },
+      {
+        title: 'Registros de acceso al sitio web',
+        paragraphs: [
+          'Cuando visitas el sitio web, el servidor puede registrar automáticamente tu dirección IP, la hora de acceso, la dirección solicitada y el tipo de navegador. Usamos estos registros solo por seguridad y para resolver problemas, y los eliminamos cuando ya no son necesarios. No los compartimos salvo que la ley lo exija.',
+        ],
+      },
+      {
+        title: 'Privacidad de los menores',
+        paragraphs: [
+          'No recogemos a sabiendas información personal directamente de menores. Los padres o tutores que tengan dudas sobre la información de un menor pueden escribirnos al contacto que figura más abajo.',
+        ],
+      },
+      {
+        title: 'Tus derechos y contacto',
+        paragraphs: [
+          'Según dónde vivas, puedes tener derecho a acceder a tu información personal, rectificarla o eliminarla, o a oponerte a su tratamiento. Como no tenemos información de cuentas, es posible que no podamos encontrar registros relacionados contigo. Para la información que trata Google, puedes dirigir tu solicitud directamente a Google.',
+          'Contacto de privacidad: Jedaeroweb. Escríbenos a través del sitio web siguiente.',
+        ],
+        link: { to: 'contact', label: 'Sitio web de Jedaeroweb' },
+      },
+      {
+        title: 'Cambios en esta política',
+        paragraphs: [
+          'Si esta política cambia, publicaremos la nueva versión y su fecha de entrada en vigor en esta página.',
+        ],
+      },
+    ],
+  },
 }

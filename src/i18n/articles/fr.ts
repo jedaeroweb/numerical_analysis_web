@@ -130,4 +130,83 @@ export const fr: Article = {
       },
     ],
   },
+  privacy: {
+    title: 'Politique de confidentialité',
+    metaTitle: 'Politique de confidentialité – Calculateur d’analyse numérique',
+    metaDescription:
+      'Les informations traitées par l’application et le site Calculateur d’analyse numérique, celles qui servent à la publicité et les choix dont vous disposez.',
+    effective: 'Date d’entrée en vigueur : 21 décembre 2026',
+    sections: [
+      {
+        title: 'En bref',
+        paragraphs: [
+          'Cette politique s’applique à l’application Calculateur d’analyse numérique (iOS et Android) et au site web proposés par Jedaeroweb.',
+        ],
+        list: [
+          'Il n’y a pas de compte, et nous ne demandons ni nom, ni adresse e-mail, ni numéro de téléphone.',
+          'Les équations saisies et vos réglages sont enregistrés uniquement sur votre appareil.',
+          'Nous affichons des annonces au moyen des services publicitaires de Google, qui traite alors certaines informations.',
+        ],
+      },
+      {
+        title: 'Informations enregistrées sur votre appareil',
+        paragraphs: [
+          'La liste de vos équations ainsi que la langue et le thème choisis sont conservés sur votre appareil, dans le stockage de l’application ou du navigateur, pour être retrouvés la fois suivante. Ces informations ne nous sont pas transmises.',
+          'Vous pouvez supprimer des équations de la liste. Désinstaller l’application ou effacer les données du site dans le navigateur supprime tout ce qui a été enregistré.',
+        ],
+      },
+      {
+        title: 'Publicité et informations traitées par Google',
+        paragraphs: [
+          'L’application affiche des annonces avec Google AdMob et le site avec Google AdSense. Google et ses partenaires publicitaires peuvent collecter et traiter les informations suivantes pour diffuser et personnaliser les annonces, mesurer leurs performances et empêcher les clics frauduleux.',
+          'Ces informations peuvent être traitées sur des serveurs situés hors de votre pays, et leur durée de conservation dépend des règles de Google. Nous ne les utilisons pas pour vous identifier.',
+        ],
+        list: [
+          'Adresse IP et position approximative estimée à partir de celle-ci',
+          'Identifiants publicitaires (s’ils sont disponibles), cookies et technologies similaires',
+          'Informations sur l’appareil, le système d’exploitation et le navigateur',
+          'Données d’utilisation, comme les affichages et clics sur les annonces, et données d’erreur et de performance',
+        ],
+        link: { to: 'google', label: 'Comment Google utilise les informations des sites et applications qui utilisent ses services' },
+      },
+      {
+        title: 'Vos choix en matière de publicité',
+        paragraphs: [
+          'Si vous ne souhaitez pas d’annonces personnalisées, vous pouvez les limiter comme suit. Le calculateur fonctionnera toujours, et des annonces non personnalisées pourront s’afficher.',
+        ],
+        list: [
+          'iOS : Réglages > Confidentialité et sécurité > Suivi',
+          'Android : supprimez l’identifiant publicitaire dans la section Annonces des paramètres (l’emplacement varie selon l’appareil)',
+          'Web : bloquez ou supprimez les cookies dans les réglages du navigateur',
+        ],
+        link: { to: 'ads', label: 'Mon centre d’annonces Google' },
+      },
+      {
+        title: 'Journaux d’accès au site',
+        paragraphs: [
+          'Lorsque vous consultez le site, le serveur peut enregistrer automatiquement votre adresse IP, l’heure d’accès, l’adresse demandée et le type de navigateur. Ces journaux servent uniquement à la sécurité et au dépannage et sont supprimés lorsqu’ils ne sont plus nécessaires. Nous ne les communiquons à personne, sauf obligation légale.',
+        ],
+      },
+      {
+        title: 'Protection des enfants',
+        paragraphs: [
+          'Nous ne collectons pas sciemment d’informations personnelles directement auprès d’enfants. Les parents ou tuteurs qui ont des questions sur les informations d’un enfant peuvent nous joindre au contact ci-dessous.',
+        ],
+      },
+      {
+        title: 'Vos droits et contact',
+        paragraphs: [
+          'Selon votre lieu de résidence, vous pouvez avoir le droit d’accéder à vos informations personnelles, de les faire rectifier ou supprimer, ou de vous opposer à leur traitement. Comme nous ne détenons aucune information de compte, il est possible que nous ne puissions pas retrouver de données vous concernant. Pour les informations traitées par Google, vous pouvez vous adresser directement à Google.',
+          'Contact pour la confidentialité : Jedaeroweb. Écrivez-nous depuis le site ci-dessous.',
+        ],
+        link: { to: 'contact', label: 'Site de Jedaeroweb' },
+      },
+      {
+        title: 'Modifications de cette politique',
+        paragraphs: [
+          'En cas de modification, la nouvelle version et sa date d’entrée en vigueur seront publiées sur cette page.',
+        ],
+      },
+    ],
+  },
 }

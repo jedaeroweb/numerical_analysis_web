@@ -17,6 +17,16 @@ export type Section = {
   formula?: Method
 }
 
+export type PrivacyLink = 'google' | 'ads' | 'contact'
+
+export type PrivacySection = {
+  title: string
+  paragraphs: string[]
+  /** 첫 문단 바로 뒤에 놓인다. */
+  list?: string[]
+  link?: { to: PrivacyLink; label: string }
+}
+
 /** 검색 결과와 브라우저 탭에 보이는 제목과 설명 */
 type Meta = { metaTitle: string; metaDescription: string }
 
@@ -35,6 +45,8 @@ export type Article = {
     /** id는 주소(#id)에 쓰이므로 언어마다 같고, 한번 공개하면 바꾸지 않는다. */
     items: { id: string; category: FaqCategory; question: string; answer: string }[]
   }
+  /** 앱과 웹이 함께 쓰는 방침. 다루는 정보가 바뀌면 모든 언어의 본문과 시행일을 고친다. */
+  privacy: Meta & { title: string; effective: string; sections: PrivacySection[] }
 }
 
 export const ARTICLES: Record<Locale, Article> = { ko, en, ja, zh, fr, es, de, pt, ru }

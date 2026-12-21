@@ -69,9 +69,10 @@ function structuredData({ locale, page }: Route, siteUrl: string): object[] {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name, item: siteUrl + routePath({ locale, page: 'home' }) },
-      { '@type': 'ListItem', position: 2, name: ARTICLES[locale][page].menu, item: url },
+      { '@type': 'ListItem', position: 2, name: page === 'privacy' ? ARTICLES[locale].privacy.title : ARTICLES[locale][page].menu, item: url },
     ],
   }
+  if (page === 'privacy') return [breadcrumb]
   if (page === 'methods') {
     const { title, metaDescription } = ARTICLES[locale].methods
     return [

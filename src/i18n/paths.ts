@@ -2,7 +2,7 @@ import { LOCALES, type Locale } from './index.ts'
 
 export const DEFAULT_LOCALE: Locale = 'ko'
 
-export const PAGES = ['home', 'methods', 'faq'] as const
+export const PAGES = ['home', 'methods', 'faq', 'privacy'] as const
 export type Page = (typeof PAGES)[number]
 
 export type Route = { locale: Locale; page: Page }

@@ -130,4 +130,83 @@ export const de: Article = {
       },
     ],
   },
+  privacy: {
+    title: 'Datenschutzerklärung',
+    metaTitle: 'Datenschutzerklärung – Numerik-Rechner',
+    metaDescription:
+      'Welche Informationen die App und die Website Numerik-Rechner verarbeiten, was für Werbung genutzt wird und welche Wahlmöglichkeiten Sie haben.',
+    effective: 'Gültig ab: 21. Dezember 2026',
+    sections: [
+      {
+        title: 'Kurzfassung',
+        paragraphs: [
+          'Diese Erklärung gilt für die App Numerik-Rechner (iOS und Android) und die Website von Jedaeroweb.',
+        ],
+        list: [
+          'Es gibt keine Benutzerkonten, und wir fragen nicht nach Name, E-Mail-Adresse oder Telefonnummer.',
+          'Eingegebene Gleichungen und Einstellungen werden nur auf Ihrem Gerät gespeichert.',
+          'Für Anzeigen nutzen wir Werbedienste von Google. Dabei verarbeitet Google einige Informationen.',
+        ],
+      },
+      {
+        title: 'Auf Ihrem Gerät gespeicherte Informationen',
+        paragraphs: [
+          'Die Liste Ihrer Gleichungen sowie die gewählte Sprache und das Design werden auf Ihrem Gerät gespeichert (im App- oder Browserspeicher), damit sie beim nächsten Mal wieder da sind. Diese Informationen werden nicht an uns übertragen.',
+          'Gleichungen können Sie aus der Liste löschen. Wenn Sie die App löschen oder die Websitedaten im Browser entfernen, wird alles Gespeicherte gelöscht.',
+        ],
+      },
+      {
+        title: 'Werbung und von Google verarbeitete Informationen',
+        paragraphs: [
+          'Die App zeigt Anzeigen über Google AdMob, die Website über Google AdSense. Google und seine Werbepartner können die folgenden Informationen erheben und verarbeiten, um Anzeigen auszuliefern und zu personalisieren, ihre Leistung zu messen und betrügerische Klicks zu verhindern.',
+          'Diese Informationen können auf Servern außerhalb Ihres Landes verarbeitet werden. Wie lange sie gespeichert werden, richtet sich nach den Richtlinien von Google. Wir nutzen sie nicht, um Sie zu identifizieren.',
+        ],
+        list: [
+          'IP-Adresse und ein daraus geschätzter ungefährer Standort',
+          'Werbe-IDs (sofern verfügbar), Cookies und ähnliche Technologien',
+          'Informationen zu Gerät, Betriebssystem und Browser',
+          'Nutzungsdaten wie Anzeigenaufrufe und Klicks sowie Fehler- und Leistungsdaten',
+        ],
+        link: { to: 'google', label: 'Wie Google Informationen von Websites oder Apps verwendet, die Google-Dienste nutzen' },
+      },
+      {
+        title: 'Ihre Werbeeinstellungen',
+        paragraphs: [
+          'Wenn Sie keine personalisierte Werbung möchten, können Sie sie wie folgt einschränken. Der Rechner funktioniert weiterhin, und Sie sehen möglicherweise nicht personalisierte Anzeigen.',
+        ],
+        list: [
+          'iOS: Einstellungen > Datenschutz & Sicherheit > Tracking',
+          'Android: Werbe-ID in den Einstellungen unter Werbung löschen (je nach Gerät an anderer Stelle)',
+          'Web: Cookies in den Browsereinstellungen blockieren oder löschen',
+        ],
+        link: { to: 'ads', label: 'Google Mein Anzeigencenter' },
+      },
+      {
+        title: 'Zugriffsprotokolle der Website',
+        paragraphs: [
+          'Beim Besuch der Website kann der Server automatisch IP-Adresse, Zugriffszeit, aufgerufene Adresse und Browsertyp protokollieren. Wir nutzen diese Protokolle nur für Sicherheit und Fehlersuche und löschen sie, sobald sie nicht mehr benötigt werden. Wir geben sie nur weiter, wenn wir gesetzlich dazu verpflichtet sind.',
+        ],
+      },
+      {
+        title: 'Datenschutz bei Kindern',
+        paragraphs: [
+          'Wir erheben wissentlich keine personenbezogenen Daten direkt von Kindern. Eltern oder Erziehungsberechtigte mit Fragen zu den Daten eines Kindes erreichen uns über den unten genannten Kontakt.',
+        ],
+      },
+      {
+        title: 'Ihre Rechte und Kontakt',
+        paragraphs: [
+          'Je nach Wohnort haben Sie das Recht auf Auskunft, Berichtigung oder Löschung Ihrer personenbezogenen Daten oder auf Widerspruch gegen die Verarbeitung. Da wir keine Kontodaten haben, können wir möglicherweise keine Einträge zu Ihrer Person finden. Bei Informationen, die Google verarbeitet, können Sie sich direkt an Google wenden.',
+          'Ansprechpartner für Datenschutz: Jedaeroweb. Bitte kontaktieren Sie uns über die folgende Website.',
+        ],
+        link: { to: 'contact', label: 'Website von Jedaeroweb' },
+      },
+      {
+        title: 'Änderungen dieser Erklärung',
+        paragraphs: [
+          'Bei Änderungen veröffentlichen wir die neue Fassung und das Datum ihres Inkrafttretens auf dieser Seite.',
+        ],
+      },
+    ],
+  },
 }

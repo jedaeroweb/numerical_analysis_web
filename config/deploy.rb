@@ -1,7 +1,7 @@
 lock "~> 3.20.1"
 
 set :application, "numerical_analysis"
-set :repo_url, "git@github.com:jedaeroweb/numerical_analysis.git"
+set :repo_url, "git@github.com:jedaeroweb/numerical_analysis_web.git"
 set :branch, "main"
 
 # nginx는 이 아래의 current/dist를 보여 준다 (config/nginx/na.jedaeroweb.co.kr.conf).

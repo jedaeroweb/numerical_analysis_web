@@ -130,4 +130,83 @@ export const en: Article = {
       },
     ],
   },
+  privacy: {
+    title: 'Privacy Policy',
+    metaTitle: 'Privacy Policy – Numerical Analysis Calculator',
+    metaDescription:
+      'What information the Numerical Analysis Calculator app and website handle, what is used for advertising, and the choices you have.',
+    effective: 'Effective date: December 21, 2026',
+    sections: [
+      {
+        title: 'Summary',
+        paragraphs: [
+          'This policy covers the Numerical Analysis Calculator app (iOS and Android) and website provided by Jedaeroweb.',
+        ],
+        list: [
+          'There are no accounts, and we do not ask for your name, email address or phone number.',
+          'The equations you enter and your settings are stored only on your device.',
+          'We use Google advertising services to show ads, and Google processes some information when it does so.',
+        ],
+      },
+      {
+        title: 'Information stored on your device',
+        paragraphs: [
+          'Your list of equations and your choice of language and theme are kept on your device, in app storage or browser storage, so that they are there next time. This information is not sent to us.',
+          'You can delete equations from the list. Deleting the app, or clearing the site data in your browser, removes everything that was stored.',
+        ],
+      },
+      {
+        title: 'Advertising and information processed by Google',
+        paragraphs: [
+          'The app shows ads through Google AdMob and the website through Google AdSense. Google and its advertising partners may collect and process the following information to deliver and personalize ads, measure their performance and prevent fraudulent clicks.',
+          'This information may be processed on servers outside your country, and Google’s policies determine how long it is kept. We do not use it to identify you.',
+        ],
+        list: [
+          'IP address, and an approximate location estimated from it',
+          'Advertising identifiers (where available), cookies and similar technologies',
+          'Device, operating system and browser information',
+          'Usage such as ad views and clicks, and error and performance data',
+        ],
+        link: { to: 'google', label: 'How Google uses information from sites or apps that use its services' },
+      },
+      {
+        title: 'Your advertising choices',
+        paragraphs: [
+          'If you do not want personalized ads, you can limit them in the following ways. The calculator will still work, and you may see ads that are not personalized.',
+        ],
+        list: [
+          'iOS: Settings > Privacy & Security > Tracking',
+          'Android: delete your advertising ID in the Ads section of Settings (its location varies by device)',
+          'Web: block or delete cookies in your browser settings',
+        ],
+        link: { to: 'ads', label: 'Google My Ad Center' },
+      },
+      {
+        title: 'Website access logs',
+        paragraphs: [
+          'When you visit the website, the server may automatically record your IP address, the time of access, the address requested and your browser type. We use these logs only for security and troubleshooting and delete them when they are no longer needed. We do not share them unless the law requires it.',
+        ],
+      },
+      {
+        title: 'Children’s privacy',
+        paragraphs: [
+          'We do not knowingly collect personal information directly from children. Parents or guardians with concerns about a child’s information can reach us using the contact below.',
+        ],
+      },
+      {
+        title: 'Your rights and contact',
+        paragraphs: [
+          'Depending on where you live, you may have the right to access, correct or delete your personal information, or to object to its processing. Because we hold no account information, we may be unable to find records that relate to you. For information processed by Google, you can make a request to Google directly.',
+          'Privacy contact: Jedaeroweb. Please get in touch through the website below.',
+        ],
+        link: { to: 'contact', label: 'Jedaeroweb website' },
+      },
+      {
+        title: 'Changes to this policy',
+        paragraphs: [
+          'If this policy changes, we will post the new version and its effective date on this page.',
+        ],
+      },
+    ],
+  },
 }
