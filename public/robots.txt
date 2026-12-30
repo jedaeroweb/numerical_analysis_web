@@ -1,0 +1,6 @@
+# See https://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file
+User-agent: *
+Allow:/
+Sitemap: https://na.jedaeroweb.co.kr/sitemap.xml
+
+#DaumWebMasterTool:ea1ab1b8bdf2f6b0fe2b2930a731b3c3ddbd010fcca47e3099d9f1755965e850:rLrYyw4MxGhimmzPahYVGQ==
