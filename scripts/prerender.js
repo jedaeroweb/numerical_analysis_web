@@ -1,4 +1,5 @@
-// vite build가 만든 index.html을 틀로 삼아 언어별 HTML, sitemap.xml, robots.txt를 만든다.
+// vite build가 만든 index.html을 틀로 삼아 언어별 HTML과 sitemap.xml을 만든다.
+// robots.txt는 public/robots.txt가 그대로 복사되므로 여기서 만들지 않는다.
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -42,10 +43,6 @@ for (const page of results) {
   await writeFile(join(dist, page.directory, 'index.html'), html)
 }
 
-await writeFile(
-  join(dist, 'robots.txt'),
-  `User-agent: *\nAllow: /\n${siteUrl ? `\nSitemap: ${siteUrl}/sitemap.xml\n` : ''}`,
-)
 await rm(temp, { recursive: true, force: true })
 
 console.log(`✓ 페이지 ${results.length}개 생성`)

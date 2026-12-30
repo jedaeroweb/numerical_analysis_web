@@ -78,7 +78,7 @@ npm run dev
 | 명령 | 설명 |
 | --- | --- |
 | `npm run dev` | 개발 서버 실행 |
-| `npm run build` | 타입 검사 후 언어별 정적 HTML, `robots.txt`, `sitemap.xml`을 `dist`에 생성 |
+| `npm run build` | 타입 검사 후 언어별 정적 HTML과 `sitemap.xml`을 `dist`에 생성 |
 | `npm run preview` | 빌드 결과 확인 |
 | `npm run lint` | ESLint 검사 |
 
@@ -89,7 +89,7 @@ npm run dev
 | `src/i18n/` | 9개 언어의 문구와 설명 글 |
 | `scripts/` | 정적 HTML과 사이트맵 생성 |
 
-직접 배포한다면 `.env`의 `SITE_URL`을 본인 주소로, `src/adsense.ts`와 `src/components/AdBanner.tsx`의 광고 ID를 본인 것으로 바꾸거나 지워 주세요.
+직접 배포한다면 `.env`의 `SITE_URL`과 `public/robots.txt`의 `Sitemap` 주소를 본인 주소로, `src/adsense.ts`와 `src/components/AdBanner.tsx`의 광고 ID를 본인 것으로 바꾸거나 지워 주세요.
 
 ## 참여하기
 
