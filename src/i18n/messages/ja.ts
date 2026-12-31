@@ -83,4 +83,12 @@ export const ja: Messages = {
   notReached: '到達できず',
   changeTheme: 'テーマを変更',
   changeLanguage: '言語を変更',
+  'inApp.title': 'ブラウザで開いてください',
+  'inApp.description': '現在、別のアプリ内で開いているため、一部の機能が正しく動作しない場合があります。',
+  'inApp.open': '既定のブラウザで開く',
+  'inApp.help': 'ボタンが動作しない場合は、アプリのメニューから「ブラウザで開く」を選ぶか、アドレスをコピーしてブラウザに貼り付けてください。',
+  'inApp.address': 'ページのアドレス',
+  'inApp.copy': 'コピー',
+  'inApp.copied': 'コピーしました',
+  'inApp.continue': 'このまま続ける',
 }

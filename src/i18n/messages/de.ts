@@ -83,4 +83,12 @@ export const de: Messages = {
   notReached: 'Nicht erreicht',
   changeTheme: 'Design wechseln',
   changeLanguage: 'Sprache wechseln',
+  'inApp.title': 'Im Browser öffnen',
+  'inApp.description': 'Diese Seite ist in einer anderen App geöffnet. Einige Funktionen arbeiten dort möglicherweise nicht richtig.',
+  'inApp.open': 'Im Standardbrowser öffnen',
+  'inApp.help': 'Falls die Schaltfläche nicht funktioniert, wähle im Menü der App „Im Browser öffnen“ oder kopiere die Adresse und füge sie in deinen Browser ein.',
+  'inApp.address': 'Adresse der Seite',
+  'inApp.copy': 'Kopieren',
+  'inApp.copied': 'Kopiert',
+  'inApp.continue': 'Trotzdem hier fortfahren',
 }

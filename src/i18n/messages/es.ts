@@ -83,4 +83,12 @@ export const es: Messages = {
   notReached: 'No alcanzado',
   changeTheme: 'Cambiar tema',
   changeLanguage: 'Cambiar idioma',
+  'inApp.title': 'Abre esta página en tu navegador',
+  'inApp.description': 'La página está abierta dentro de otra aplicación y algunas funciones podrían no funcionar bien.',
+  'inApp.open': 'Abrir en el navegador predeterminado',
+  'inApp.help': 'Si el botón no funciona, elige «Abrir en el navegador» en el menú de la aplicación, o copia la dirección y pégala en tu navegador.',
+  'inApp.address': 'Dirección de la página',
+  'inApp.copy': 'Copiar',
+  'inApp.copied': 'Copiado',
+  'inApp.continue': 'Continuar aquí',
 }

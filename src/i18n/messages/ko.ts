@@ -81,6 +81,14 @@ export const ko = {
   notReached: '도달하지 못함',
   changeTheme: '테마 변경',
   changeLanguage: '언어 변경',
+  'inApp.title': '기본 브라우저로 열어 주세요',
+  'inApp.description': '지금은 다른 앱 안에서 열려 있어 일부 기능이 제대로 동작하지 않을 수 있어요.',
+  'inApp.open': '기본 브라우저로 열기',
+  'inApp.help': '버튼이 동작하지 않으면 앱 메뉴에서 ‘다른 브라우저로 열기’를 고르거나, 주소를 복사해 브라우저에 붙여 넣으세요.',
+  'inApp.address': '페이지 주소',
+  'inApp.copy': '주소 복사',
+  'inApp.copied': '복사됨',
+  'inApp.continue': '그냥 여기서 계속 보기',
 }
 
 export type MessageKey = keyof typeof ko

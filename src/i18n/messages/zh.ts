@@ -83,4 +83,12 @@ export const zh: Messages = {
   notReached: '未到达',
   changeTheme: '切换主题',
   changeLanguage: '切换语言',
+  'inApp.title': '请在浏览器中打开',
+  'inApp.description': '当前页面在其他应用内打开，部分功能可能无法正常使用。',
+  'inApp.open': '用默认浏览器打开',
+  'inApp.help': '如果按钮无效，请在应用菜单中选择“在浏览器中打开”，或复制网址并粘贴到浏览器中。',
+  'inApp.address': '页面网址',
+  'inApp.copy': '复制网址',
+  'inApp.copied': '已复制',
+  'inApp.continue': '仍在此处继续',
 }

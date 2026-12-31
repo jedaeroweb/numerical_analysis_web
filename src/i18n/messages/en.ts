@@ -83,4 +83,12 @@ export const en: Messages = {
   notReached: 'Not reached',
   changeTheme: 'Change theme',
   changeLanguage: 'Change language',
+  'inApp.title': 'Open in your browser',
+  'inApp.description': 'This page is open inside another app, so some features may not work properly.',
+  'inApp.open': 'Open in default browser',
+  'inApp.help': 'If the button does not work, choose “Open in browser” from the app’s menu, or copy the address and paste it into your browser.',
+  'inApp.address': 'Page address',
+  'inApp.copy': 'Copy address',
+  'inApp.copied': 'Copied',
+  'inApp.continue': 'Continue here anyway',
 }

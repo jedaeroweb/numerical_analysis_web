@@ -5,6 +5,7 @@ import { AdBanner } from './components/AdBanner.tsx'
 import { Faq } from './components/Faq.tsx'
 import { Footer } from './components/Footer.tsx'
 import { Header } from './components/Header.tsx'
+import { InAppBrowserDialog } from './components/InAppBrowserDialog.tsx'
 import { Methods } from './components/Methods.tsx'
 import { Privacy } from './components/Privacy.tsx'
 import { Solver } from './components/Solver.tsx'
@@ -33,6 +34,7 @@ function App() {
         {page === 'privacy' && <Privacy />}
       </main>
       <Footer />
+      <InAppBrowserDialog />
     </>
   )
 }
